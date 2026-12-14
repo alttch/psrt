@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/alttch/psrt/main/psrt-logo.png"
 width="100" />
 
-*Note*: The repository is no longer active. Consider switching to [Velor Wave](https://velortechnologies.com/tech/wave/), 100% compatible broker but with smaller footprint and 2-in-1 PSRT and MQTT support.
+**Note: The repository is no longer active. Consider switching to [Velor Wave](https://velortechnologies.com/tech/wave/), 100% compatible broker but with smaller footprint and 2-in-1 PSRT and MQTT support.**
 
 ## What is PSRT
 
